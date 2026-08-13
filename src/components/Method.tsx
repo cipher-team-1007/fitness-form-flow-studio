@@ -31,11 +31,11 @@ export function Method() {
           <p className="font-serif text-3xl md:text-4xl text-charcoal">Movement with Intention</p>
         </AnimatedSection>
 
-        <div className="space-y-32">
-         {methods.map((method, index) => (
-        <div className="space-y-32">
-         {methods.map((method, index) => (
-            <AnimatedSection aria-label={method.title}>
+ <div className="space-y-32">
+ {methods.map((method) => (
+    <div className="space-y-32">
+    {methods.map((method) => (
+        <AnimatedSection aria-label={method.title}>
             <img src={method.image} alt={method.title} />
             <div>
               <h3 className="text-2xl md:text-3xl text-charcoal">{method.title}</h3>
