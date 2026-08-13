@@ -1,13 +1,16 @@
-<!doctype html>
-<html lang="en">
+ <!doctype html>
+ <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Form & Flow | Premium Fitness Studio</title>
+    <meta name="description" content="Premium Fitness Studio for all your fitness needs">
+    <link rel="preload" href="/src/main.tsx" as="script">
   </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+ <body>
+  <body lazyload>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx" defer></script>
+ </body>
+ </html>
 

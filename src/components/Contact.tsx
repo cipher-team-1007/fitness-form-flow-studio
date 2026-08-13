@@ -12,25 +12,25 @@ export function Contact() {
             <form className="space-y-8" onSubmit={(e) => e.preventDefault()}>
               <div>
                 <label htmlFor="name" className="block text-[10px] tracking-[0.25em] uppercase text-charcoal/60 mb-2">Name</label>
-                <input 
-                  type="text" 
-                  id="name" 
+                <input
+                  type="text" aria-label="Name"
+                  id="name"
                   className="w-full bg-transparent border-b border-charcoal/20 pb-2 text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none"
                 />
               </div>
               <div>
                 <label htmlFor="email" className="block text-[10px] tracking-[0.25em] uppercase text-charcoal/60 mb-2">Email</label>
-                <input 
-                  type="email" 
-                  id="email" 
+                <input
+                  type="email" aria-label="Email"
+                  id="email"
                   className="w-full bg-transparent border-b border-charcoal/20 pb-2 text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none"
                 />
               </div>
               <div>
                 <label htmlFor="message" className="block text-[10px] tracking-[0.25em] uppercase text-charcoal/60 mb-2">Message (Optional)</label>
-                <input 
-                  type="text" 
-                  id="message" 
+                <input
+                  type="text" aria-label="Message (Optional)"
+                  id="message"
                   className="w-full bg-transparent border-b border-charcoal/20 pb-2 text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none"
                 />
               </div>
