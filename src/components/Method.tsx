@@ -22,19 +22,39 @@ const methods = [
   }
 ];
 
-export function Method() {
-  return (
-    <section id="method" className="py-24 md:py-32 bg-cream">
+ export function Method() {
+    return (
+ export function Method() {
+    return (
+      <section id="method" className="py-24 md:py-32 bg-cream" aria-label="Methods Section" aria-describedby="method-description">
+      <meta name="description" content="Movement with Intention"/>
       <div className="max-w-7xl mx-auto px-6">
         <AnimatedSection className="mb-24 md:text-center">
+            <h2 className="text-[10px] tracking-[0.25em] uppercase text-charcoal/60 mb-6" id="method-description">The Method</h2>
+        <div className="max-w-7xl mx-auto px-6">
+           <AnimatedSection className="mb-24 md:text-center">
           <h2 className="text-[10px] tracking-[0.25em] uppercase text-charcoal/60 mb-6">The Method</h2>
           <p className="font-serif text-3xl md:text-4xl text-charcoal">Movement with Intention</p>
         </AnimatedSection>
 
         <div className="space-y-32">
-          {methods.map((method, index) => (
-            <AnimatedSection 
-              key={method.id} 
+       {methods.map((method, index) => (
+        <div className="space-y-32">
+         {methods.map((method, index) => (
+       <AnimatedSection aria-label={method.title}>
+       <img src={method.image} loading="lazy"/>
+      <a href="#" aria-label={method.title}>{method.title}</a>
+            <img src={method.image} alt={method.title} />
+            <div>
+              <h3 className="text-2xl md:text-3xl text-charcoal">{method.title}</h3>
+              <p className="font-serif text-lg md:text-xl text-charcoal">{method.description}</p>
+            </div>
+          </AnimatedSection>
+        ))}
+        </div>
+      </div>
+    </section>
+              key={method.id}
               className={`flex flex-col ${index % 2 === 1 ? 'md:flex-row-reverse' : 'md:flex-row'} gap-12 md:gap-24 items-center`}
             >
               <div className="w-full md:w-1/2 overflow-hidden aspect-[4/5] md:aspect-[3/4]">
