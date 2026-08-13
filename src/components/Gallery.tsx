@@ -31,12 +31,21 @@ export function Gallery() {
           <motion.div style={{ y: y1 }} className="mt-0 md:mt-12">
             <div className="aspect-[3/4] overflow-hidden">
               <img src={images[0]} alt="Studio space" className="w-full h-full object-cover filter brightness-95" referrerPolicy="no-referrer" />
+              <img src={images[0]} alt="Studio space" className="w-full h-full object-cover filter brightness-95" referrerPolicy="no-referrer" />
             <div className="aspect-[3/4] overflow-hidden">
-            <img src={images[0]} alt="Studio space" className="w-full h-full object-cover filter brightness-95" referrerPolicy="no-referrer" />
+              <img src={images[0]} alt="Image of the studio space" className="w-full h-full object-cover filter brightness-95" referrerPolicy="no-referrer" />
+            <img src={images[0]} alt="Another view of the studio space" className="w-full h-full object-cover filter brightness-95" referrerPolicy="no-referrer" />
+            </div>
             <img src={images[0]} alt="Image of the studio space" className="w-full h-full object-cover filter brightness-95" referrerPolicy="no-referrer" />
             </div>
           </motion.div>
+              <img src={images[1]} alt="Studio detail" className="w-full h-full object-cover filter brightness-95" referrerPolicy="no-referrer" />
+            </div>
+          </motion.div>
           <motion.div style={{ y: y2 }} className="mt-12 md:mt-32">
+          </motion.div>
+          <motion.div style={{ y: y3 }} className="mt-12 md:mt-0">
+              <div className="aspect-[3/4] overflow-hidden">
           </motion.div>
           <motion.div style={{ y: y2 }} className="mt-12 md:mt-32">
             <div className="aspect-[4/5] overflow-hidden">
