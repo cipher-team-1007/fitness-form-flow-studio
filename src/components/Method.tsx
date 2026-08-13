@@ -32,9 +32,9 @@ export function Method() {
         </AnimatedSection>
 
         <div className="space-y-32">
-          {methods.map((method, index) => (
-            <AnimatedSection 
-              key={method.id} 
+         {methods.map((method, index) => (
+            <AnimatedSection aria-label={method.title}
+              key={method.id}
               className={`flex flex-col ${index % 2 === 1 ? 'md:flex-row-reverse' : 'md:flex-row'} gap-12 md:gap-24 items-center`}
             >
               <div className="w-full md:w-1/2 overflow-hidden aspect-[4/5] md:aspect-[3/4]">
