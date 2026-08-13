@@ -27,8 +27,9 @@ const methods = [
  export function Method() {
     return (
       <section id="method" className="py-24 md:py-32 bg-cream" aria-label="Methods Section" aria-describedby="method-description">
-        <div className="max-w-7xl mx-auto px-6">
-           <AnimatedSection className="mb-24 md:text-center">
+      <meta name="description" content="Movement with Intention"/>
+      <div className="max-w-7xl mx-auto px-6">
+        <AnimatedSection className="mb-24 md:text-center">
             <h2 className="text-[10px] tracking-[0.25em] uppercase text-charcoal/60 mb-6" id="method-description">The Method</h2>
         <div className="max-w-7xl mx-auto px-6">
            <AnimatedSection className="mb-24 md:text-center">
