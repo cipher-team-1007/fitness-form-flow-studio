@@ -31,11 +31,13 @@ const methods = [
           <p className="font-serif text-3xl md:text-4xl text-charcoal">Movement with Intention</p>
         </AnimatedSection>
 
- <div className="space-y-32">
- <div className="space-y-32">
- {methods.map((method) => (
+    <div className="space-y-32">
+    <div className="space-y-32">
+    {methods.map((method) => (
     <AnimatedSection aria-label={method.title} loading="lazy">
-        <img src={method.image} alt={method.title} />
+        <AnimatedSection aria-label={method.title} loading="lazy">
+        <img src={method.image} alt={`${method.title} - ${method.description}`} />
+    </AnimatedSection>
         <h3 className="text-2xl md:text-3xl text-charcoal">{method.title}</h3>
         <p className="font-serif text-lg md:text-xl text-charcoal">{method.description}</p>
         <AnimatedSection aria-label={method.title}>
