@@ -22,11 +22,11 @@ const methods = [
   }
 ];
 
-export function Method() {
-  return (
-    <section id="method" className="py-24 md:py-32 bg-cream">
-      <div className="max-w-7xl mx-auto px-6">
-        <AnimatedSection className="mb-24 md:text-center">
+ export function Method() {
+    return (
+      <section id="method" className="py-24 md:py-32 bg-cream" aria-label="Methods Section">
+        <div className="max-w-7xl mx-auto px-6">
+           <AnimatedSection className="mb-24 md:text-center">
           <h2 className="text-[10px] tracking-[0.25em] uppercase text-charcoal/60 mb-6">The Method</h2>
           <p className="font-serif text-3xl md:text-4xl text-charcoal">Movement with Intention</p>
         </AnimatedSection>
