@@ -12,8 +12,8 @@ export function Contact() {
             <form className="space-y-8" onSubmit={(e) => e.preventDefault()}>
               <div>
                 <label htmlFor="name" className="block text-[10px] tracking-[0.25em] uppercase text-charcoal/60 mb-2">Name</label>
-                <input 
-                  type="text" 
+                <input aria-label="Form field"
+                  type="text"
                   id="name" 
                   className="w-full bg-transparent border-b border-charcoal/20 pb-2 text-charcoal focus:outline-none focus:border-charcoal transition-colors rounded-none"
                 />
